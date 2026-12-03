@@ -1,1 +1,3 @@
+> **Archived (2026-12-03).** This repository is an old example implementation (last updated in 2019). It is not maintained and is not used anywhere. Its dependencies are intentionally left as they were at the time, so the Dependabot alerts for them were risk-accepted ("vulnerable code is not actually used") and are being closed by archiving, rather than fixed. This archiving is the owner's own decision, not part of GitHub's automatic pause of Dependabot alerts on inactive repositories.
+
 A simple i18n implementation thanks to [React](https://reactjs.org/), [Redux](https://redux.js.org/), and [react-redux-i18n](https://github.com/artisavotins/react-redux-i18n) (and their deps).
